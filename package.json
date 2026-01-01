@@ -1,0 +1,38 @@
+{
+  "name": "exclude-decorator",
+  "displayName": "Exclude File Decorator",
+  "description": "Decorates files listed in .git/info/exclude with visual markers",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["*"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "excludeDecorator.refresh",
+        "title": "Refresh Exclude Decorations"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "mocha --require ts-node/register 'src/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.1",
+    "@types/node": "^18.x",
+    "@types/vscode": "^1.74.0",
+    "mocha": "^10.2.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0",
+    "fast-check": "^3.13.0"
+  },
+  "dependencies": {
+    "ignore": "^5.2.4"
+  }
+}
