@@ -1,13 +1,22 @@
 {
-  "name": "exclude-decorator",
-  "displayName": "Exclude File Decorator",
+  "name": "git-exclude-decorator",
+  "publisher": "kozilla",
+  "displayName": "Git Exclude Decorator",
   "description": "Decorates files listed in .git/info/exclude with visual markers",
   "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dot-scm/git-exclude-decorator"
+  },
   "engines": {
     "vscode": "^1.74.0"
   },
-  "categories": ["Other"],
-  "activationEvents": ["*"],
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
@@ -21,7 +30,8 @@
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
-    "test": "mocha --require ts-node/register 'src/**/*.test.ts'"
+    "test": "mocha --require ts-node/register 'src/**/*.test.ts'",
+    "push": "vsce publish"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.1",
